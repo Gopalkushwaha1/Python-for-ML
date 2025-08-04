@@ -76,7 +76,7 @@ I’ll be regularly updating this repository with clean, beginner-friendly examp
 ## 📫 Let's Connect!
 
 > Made with 💻 and ☕ by **Gopal Kushwaha**  
-> [LinkedIn](https://www.linkedin.com/in/gopal-kushwaha/) • [Email](mailto:kushwahagopal2003@gmail.com)
+> [LinkedIn](https://www.linkedin.com/in/gopalkushwaha07/) • [Email](mailto:kushwahagopal2003@gmail.com)
 
 ---
 
